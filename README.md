@@ -5,14 +5,14 @@
 - 语言：Python 3.8+
 - 核心库：OpenCV（图像处理）、NumPy（矩阵运算）、imutils（轮廓排序 / 缩放）
 - 关键算法：形态学礼帽 + Sobel 梯度 + 闭运算 + Otsu 二值化 + `TM_CCOEFF` 模板匹配
-- 平台：Windows（示例路径为 `E:\CV_learming`）
+- 平台：Windows（示例路径为 `E:\CV_learning`）
 
 ---
 
 ## 一、目录结构
 
 ```text
-E:\CV_learming\
+E:\CV_learning\
 ├── ocr_template_match.py    # 主程序
 ├── myutils.py               # 工具函数（resize / sort_contours）
 └── img\
@@ -47,7 +47,7 @@ python -c "import imutils; print(imutils.__version__)"
 
 ## 三、启动命令
 
-在项目根目录（`E:\CV_learming`）下执行：
+在项目根目录（`E:\CV_learning`）下执行：
 
 ```powershell
 python ocr_template_match.py -i img/card.png -t img/tmp.png
@@ -145,7 +145,7 @@ flowchart TD
 当前目录下没有该脚本。先 `cd` 到脚本所在目录：
 
 ```powershell
-cd E:\CV_learming
+cd E:\CV_learning
 python ocr_template_match.py -i img/card.png -t img/tmp.png
 ```
 
